@@ -126,62 +126,43 @@ Gemini Enterprise は **1 つのプロジェクトで複数アプリケーショ
 
 ## 2.1. URL の取得
 
-といいつつ、接続先の確認と配布は管理者にしかできません・・
+といいつつ、接続先の確認と配布は管理者のお仕事です。
 
-`アプリの概要` ページにもどり、Gemini Enterprise ウェブ アプリケーションの URL をコピーしてください。
+`概要` ページにもどり、Gemini Enterprise ウェブ アプリケーションの URL をコピーしてください。
 
 ![2.1.1](https://github.com/pottava/gemini-enterprise-handson/wiki/images/2-1-1.png)
 
 ## 2.2. ようこそ！
 
-URL をブラウザで開くと以下のような画面が表示されると思います。
+ユーザーとして URL をブラウザで開くと、以下のような画面が表示されると思います。  
+`使ってみる` をクリックして使い始めましょう！
 
 ![2.2.1](https://github.com/pottava/gemini-enterprise-handson/wiki/images/2-2-1.png)
 
 では実際にチャットをしてみましょう！
 
 ただその前に  
-入力欄のすぐ下に設置されている `ツール` ボタンをクリックし  
+入力欄のすぐ下に設置されている `+` の右隣のボタンをクリックし  
 `エンタープライズ ウェブ検索で検索` を選択してください。
-
-![2.2.2](https://github.com/pottava/gemini-enterprise-handson/wiki/images/2-2-2.png)
 
 その状態で聞きたいことを入力し、Enter を押すと
 
-![2.2.3](https://github.com/pottava/gemini-enterprise-handson/wiki/images/2-2-3.png)
+![2.2.2](https://github.com/pottava/gemini-enterprise-handson/wiki/images/2-2-2.png)
 
 以下のような結果が返ってくると思います。
 
-実際に各応答に利用された検索ソースは地球儀マークから確認できますし  
-応答の一番下をクリックすると右側のペインからその一覧をご参照いただくこともできます。
+実際に各応答に利用された検索ソースは灰色のツールチップから確認できますし  
+応答の一番下をクリックすると右側のペインから参照したソース一覧をご参照いただくこともできます。
 
-![2.2.4](https://github.com/pottava/gemini-enterprise-handson/wiki/images/2-2-4.png)
+![2.2.3](https://github.com/pottava/gemini-enterprise-handson/wiki/images/2-2-3.png)
 
-ツールやデータをあれこれ変えて動かしてみたり  
-サイドメニューの **NotebookLM for Enterprise** もぜひお試しください！
-
-特に NotebookLM for Enterprise は `ソースを追加` において  
-[NotebookLM in Pro](https://notebooklm.google/plans?hl=ja) でも利用可能な
-
-- PDF
-- .txt
-- Markdown
-- 音声（例: mp3）
-
-に加え、
-
-- Microsoft Word
-- Microsoft PowerPoint
-- Microsoft Excel
-- 画像 (.png, .jpg, .jpeg)
-
-といったファイルも扱えます！ぜひお試しください 💪
-
-![2.2.5](https://github.com/pottava/gemini-enterprise-handson/wiki/images/2-2-5.png)
+ツールやデータをあれこれ変えてお試しください 💪
 
 # 3. データストアの利用
 
 Google ドライブや Cloud Storage に保存したデータを検索対象にしてみましょう。
+
+（UI での AI エージェント作成を試したい方は 4 章に進んでください）
 
 ## 3.1. Google ドキュメントの作成
 
@@ -322,10 +303,92 @@ Gemini Enterprise にもどり、左上の `新規` ボタンから新しいチ�
 
 ![3.2.3](https://github.com/pottava/gemini-enterprise-handson/wiki/images/3-2-3.png)
 
-## 3.3 中級編へ・・
+# 4. エージェントの作成
 
-Cloud Storage を使った問い合わせや、カスタムエージェントの登録など  
-クラウドの別サービスを利用した応用編は以下から実施いただけます。  
-https://github.com/pottava/gemini-enterprise-handson
+Gemini Enterprise の [Agent Gallery](https://docs.cloud.google.com/gemini/enterprise/docs/agents-gallery?hl=ja) はエージェントの作成や管理などを行うことができます。
+
+## 4.1. Gemini によるエージェント自動生成
+
+左のメニューから `エージェントを作成` を選択してください。
+
+![4.1.1](https://github.com/pottava/gemini-enterprise-handson/wiki/images/4-1-1.png)
+
+画面の入力欄に以下のプロンプトと入力し、実行しましょう。Gemini が AI エージェントを自動で検討・作成してくれます。
+
+```text
+自社や自社のサービスを、一般の方向けに紹介するショート動画生成 AI エージェント。
+
+エージェントの利用者を A、紹介したい自社やそのサービスを B、B の利用者を C としたとき
+
+1. A から B の概要や特徴、ターゲットとなる C の想定をヒアリング、必要なら商品画像などを受け取ります
+2. 魅力的な動画を生成するのに十分な情報が揃った段階で、まずはシナリオを生成
+3. A に提示し、了承を得るまでアドバイスをもらいながら 1 ~ 2 を繰り返します
+4. A から了承が得られたら、キービジュアル画像をいくつか生成
+5. A に提示し、ニュアンスを確認。OK がでるまで何度か 4 ~ 5 を繰り返します
+6. 画像に OK がでたら、シナリオ上重要なシーンを絵コンテとして出力
+7. その完成形も A と相談しながらすり合わせをしてください
+8. ここまですべて OK となったら動画制作に向かいます。まずは Veo 向けの詳細なスクリプトを生成します
+9. その上で動画を生成、A に提示し、必要なら 8 を再度実行します。
+10. すべての成果物、特にシナリオやプロンプトを再現性のためにまとめて提示します
+
+という動きを実現したいです。
+
+動画や画像の生成にあたっては、Veo や Nano Banana のベストプラクティスに沿ってください。
+- https://docs.cloud.google.com/vertex-ai/generative-ai/docs/video/video-gen-prompt-guide
+- https://docs.cloud.google.com/vertex-ai/generative-ai/docs/image/img-gen-prompt-guide
+
+その他品質チェックやプロンプト職人などをサブエージェントして用意するかどうかは委ねます。
+
+とはいえ現状、本機能では画像や動画が上手に数多くは生成できない認識です。
+
+そのため、一時的な回避策として Veo や Nano Banana 向けの高品質なプロンプトを返してください。
+あなたに変わって A に実行してもらい「もっとこうしたい」というフィードバックで成果を改良してください。
+```
+
+![4.1.2](https://github.com/pottava/gemini-enterprise-handson/wiki/images/4-1-2.png)
+
+しばらくするとエージェントが完成し、画面に切り替わります。  
+画面上部の `フロー` をクリックしてください。
+
+![4.1.3](https://github.com/pottava/gemini-enterprise-handson/wiki/images/4-1-3.png)
+
+箱の一つひとつがエージェントです。つまり今回は 6 つのマルチエージェント システムが構成されたようです。  
+箱をクリックすると、エージェントごとの定義も確認できます。
+
+![4.1.4](https://github.com/pottava/gemini-enterprise-handson/wiki/images/4-1-4.png)
+
+画面上部の `詳細` をクリックしてください。
+
+Gemini Enterprise 上の表示名称や説明を設定できます。名前には
+
+```text
+動画作成支援エージェント
+```
+
+説明には以下の文章をコピーしてください。
+
+```text
+企業やサービスのプロモーション動画制作を支援します。初期コンセプトからシナリオ、キービジュアル、絵コンテまで。現在直接的なメディア生成はサポートされていないため、代わりにみなさんに実行いただける Veo や Nano Banana 向けの高品質プロンプトを生成します。
+```
+
+記入したらが、画面右上の `作成` ボタンを押してください。
+
+![4.1.5](https://github.com/pottava/gemini-enterprise-handson/wiki/images/4-1-5.png)
+
+しばらくすると、エージェントがデプロイされます。実際に使ってみましょう！
+
+![4.1.6](https://github.com/pottava/gemini-enterprise-handson/wiki/images/4-1-6.png)
+
+みなさんの身近なサービスを指定して、支援をお願いしてみてください。
+
+![4.1.7](https://github.com/pottava/gemini-enterprise-handson/wiki/images/4-1-7.png)
+
+このエージェントは複数のステップを確認を取りながら進める仕様です。  
+内容を確認しながら、最終的に期待される動画生成プロンプトまでぜひお試しください :)
+
+![4.1.8](https://github.com/pottava/gemini-enterprise-handson/wiki/images/4-1-8.png)
+
+![4.1.9](https://github.com/pottava/gemini-enterprise-handson/wiki/images/4-1-9.png)
+
 
 お疲れさまでした 🎉
