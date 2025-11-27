@@ -309,6 +309,8 @@ Gemini Enterprise の [エージェント ギャラリー](https://docs.cloud.go
 
 ## 4.1. プロンプトのみでの作成
 
+## 4.1.1. エージェントの作成
+
 左のメニューから `エージェントを作成` を選択してください。
 
 ![4.1.1](https://github.com/pottava/gemini-enterprise-handson/wiki/images/4-1-1.png)
@@ -375,6 +377,8 @@ Gemini Enterprise 上の表示名称や説明を設定できます。名前に�
 
 ![4.1.5](https://github.com/pottava/gemini-enterprise-handson/wiki/images/4-1-5.png)
 
+## 4.1.2. エージェントの利用
+
 しばらくすると、エージェントがデプロイされます。実際に使ってみましょう！
 
 ![4.1.6](https://github.com/pottava/gemini-enterprise-handson/wiki/images/4-1-6.png)
@@ -394,6 +398,8 @@ Gemini Enterprise 上の表示名称や説明を設定できます。名前に�
 ## 4.2. 詳細設定による作り込み
 
 今度は一つひとつを自分で設定しながら、論文探索エージェントを作ってみましょう。
+
+## 4.2.1. エージェントの作成
 
 先ほど同様、左のメニューからもう一度 `エージェントを作成` を選択してください。
 
@@ -415,13 +421,13 @@ Gemini Enterprise 上の表示名称や説明を設定できます。名前に�
 Chief_Editor_Agent
 ```
 
-名前
+説明
 
 ```text
 ユーザーからのITトレンドに関する調査依頼を受け付け、学術論文（arXiv）に基づいた最新動向レポートを作成する責任者です。リサーチャーと解説者にタスクを分配し、その結果を統合して最終的なレポートを生成します。信頼性の高い学術情報を提供することを目的とします。
 ```
 
-名前
+指示
 
 ```text
 あなたは IT トレンドと学術論文の動向を調査するチームの「編集長」です。
@@ -501,13 +507,13 @@ Chief_Editor_Agent
 Researcher_Agent
 ```
 
-名前
+説明
 
 ```text
 arXiv API 専門のリサーチャー。編集長からの指示（検索クエリ）に基づき、arXiv API を使用して最新の学術論文を検索・抽出します。信頼性担保のため、Google 検索は絶対に使用しません。
 ```
 
-名前
+指示
 
 ```text
 あなたは学術データベースarXiv専門の「リサーチャー」です。
@@ -621,13 +627,13 @@ arXiv API 専門のリサーチャー。編集長からの指示（検索クエ�
 Explainer_Agent
 ```
 
-名前
+説明
 
 ```text
 専門用語の解説者。編集長からの指示に基づき、論文に含まれる難解な技術キーワード をWikipedia API で調査し、エンジニア向けに分かりやすく簡潔な解説を提供します。
 ```
 
-名前
+指示
 
 ```text
 あなたはIT分野の専門用語に精通した「解説者」です。
@@ -687,13 +693,15 @@ Explainer_Agent
 論文調査エージェント
 ```
 
-名前
+説明
 
 ```text
 arXiv と Wikipedia のみを使い、あなたの興味のあるテーマについて直近 6 ヶ月の論文動向を調査します。
 ```
 
 ![4.2.9](https://github.com/pottava/gemini-enterprise-handson/wiki/images/4-2-9.png)
+
+## 4.2.2. エージェントの利用
 
 しばらくすると、エージェントがデプロイされます。実際に使ってみましょう！
 
@@ -706,7 +714,7 @@ arXiv と Wikipedia のみを使い、あなたの興味のあるテーマにつ
 ![4.2.12](https://github.com/pottava/gemini-enterprise-handson/wiki/images/4-2-12.png)
 
 
-## 4.3 おわり
+## 4.3. おわり
 
 Gemini Enterprise ハンズオンは以上です。
 
