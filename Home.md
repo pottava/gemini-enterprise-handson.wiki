@@ -714,7 +714,20 @@ arXiv と Wikipedia のみを使い、あなたの興味のあるテーマにつ
 ![4.2.12](https://github.com/pottava/gemini-enterprise-handson/wiki/images/4-2-12.png)
 
 
-## 4.3. おわり
+## 4.3. コーディングでの作成
+
+ADK などを使って Python でコーディングした AI エージェントの登録方法を見てみます。
+
+## 4.3.1. エージェントの利用
+
+しばらくすると、エージェントがデプロイされます。実際に使ってみましょう！
+
+以下リンクをハンズオンの実行環境と同じブラウザで新しいタブとして開いてください。
+
+https://ssh.cloud.google.com/cloudshell/open?cloudshell_git_repo=https://github.com/pottava/gemini-enterprise-handson&cloudshell_tutorial=agent.md
+
+
+## 4.4 おわり
 
 Gemini Enterprise ハンズオンは以上です。
 
