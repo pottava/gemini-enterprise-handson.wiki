@@ -85,7 +85,7 @@ Gemini Enterprise app は **1 つのプロジェクトで複数アプリケー�
 エンドユーザにより安心し、便利に使ってもらうための設定を加えていきましょう。
 
 
-## 1.5. 構成の変更
+## 1.4. 構成の変更
 
 左のメニューから `構成` を選び、上部のタブメニューにある `アシスタント` を選択してください。
 
@@ -104,38 +104,6 @@ Gemini Enterprise app は **1 つのプロジェクトで複数アプリケー�
 `機能管理` に移動したら `エージェント デザイナーを有効にする` を `on` に切り替え `Save` ボタンで設定を保存してください。
 
 ![1.5.5](https://github.com/pottava/gemini-enterprise-handson/wiki/images/1-5-5.png)
-
-
-## 1.6. ユーザーの追加
-
-ここまで設定してきた Gemini Enterprise アプリケーションにユーザーを追加します。
-
-すべての Gemini Enterprise アプリケーションを横断する共通の設定画面を開きましょう。以下の URL を **Ctrl キーを押しながらクリック**してください。  
-https://console.cloud.google.com/gemini-enterprise/user-license
-
-Gemini Enterprise は月あたりのユーザー数でライセンスを購入して利用するサービスであり、  
-ユースケースに応じて事前に[エディション](https://docs.cloud.google.com/gemini/enterprise/docs/editions?hl=ja)を選んでライセンスを購入する必要があるのですが  
-今回は 30 日間の無償ライセンスであるため `Gemini Enterprise ライセンス` についてはそのままで OK です。
-
-![1.6.1](https://github.com/pottava/gemini-enterprise-handson/wiki/images/1-6-1.png)
-
-ということで `ユーザーの追加` をクリックしてください。
-
-![1.6.2](https://github.com/pottava/gemini-enterprise-handson/wiki/images/1-6-2.png)
-
-追加したいメンバーのアドレスを入力し `free_trial_gemini` を選択、`送信` します。
-
-![1.6.3](https://github.com/pottava/gemini-enterprise-handson/wiki/images/1-6-3.png)
-
-メンバーが追加できたら **追加したい [Gemini Enterprise アプリ](https://console.cloud.google.com/gemini-enterprise/apps)の** 画面にもどり、  
-`IAM 権限を設定する` セクションの `アクセスを許可` をクリックしてください。
-
-![1.6.4](https://github.com/pottava/gemini-enterprise-handson/wiki/images/1-6-4.png)
-
-`プリンシパル` として先ほど追加したユーザーを改めて指定して、このアプリケーションにアクセスするための権限である **ディスカバリー エンジン ユーザー** を選び、`保存` をクリックしてください。  
-（エージェントの設定なども任せたい場合は「ディスカバリー エンジン編集者」としてください）
-
-![1.6.5](https://github.com/pottava/gemini-enterprise-handson/wiki/images/1-6-5.png)
 
 
 管理者としての初期設定は以上です！  
