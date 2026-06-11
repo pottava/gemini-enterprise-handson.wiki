@@ -45,9 +45,23 @@ https://github.com/pottava/gemini-enterprise-handson/wiki
 Gemini Enterprise app は **1 つのプロジェクトで複数アプリケーションを起動できる**ようになっています。  
 例えば、ユーザー部門別や店舗別に各業務に特化したアプリを配布するといった使い方です。
 
-今回はお試しで 1 つ作るだけなので、名前やリージョンはそのまま `作成` をクリックします。
+今回はお試しで 1 つ作るだけなので、このまま `作成` をクリックしたくなりますが・・  
+ちょっと待ってください。ハンズオンの都合でリージョンを **us にしたい** ため  
+いったん `アプリ` の画面に移動してください。
 
-![1.2.2](https://github.com/pottava/gemini-enterprise-handson/wiki/images/1-2-1.png)
+![1.2.1](https://github.com/pottava/gemini-enterprise-handson/wiki/images/1-2-5.png)
+
+現在地の `編集` ボタンを押し `マルチリージョン` を **us** に変更し、保存してください。
+
+![1.2.2](https://github.com/pottava/gemini-enterprise-handson/wiki/images/1-2-2.png)
+
+現在地が `us` に変わっていることが確認できたら `新しいアプリを作成` をクリックしてください。
+
+![1.2.3](https://github.com/pottava/gemini-enterprise-handson/wiki/images/1-2-3.png)
+
+名前はそのまま、**リージョンが us であることw確認し**、`作成` をクリックします。
+
+![1.2.4](https://github.com/pottava/gemini-enterprise-handson/wiki/images/1-2-4.png)
 
 
 ## 1.3. 認証
@@ -87,13 +101,9 @@ Gemini Enterprise app は **1 つのプロジェクトで複数アプリケー�
 
 続いて、2 つ隣のタブ `機能管理` の設定を変更します。
 
-`機能管理` に移動したら `エージェント デザイナーを有効にする` を `on` に切り替えましょう。
+`機能管理` に移動したら `エージェント デザイナーを有効にする` を `on` に切り替え `Save` ボタンで設定を保存してください。
 
-![1.5.3](https://github.com/pottava/gemini-enterprise-handson/wiki/images/1-5-3.png)
-
-少し下にスクロールして `キャンバスを有効にする` と `画像生成 > Gemini 3.1 flash image` も `on` に切り替え `Save` ボタンで設定を保存してください。
-
-![1.5.4](https://github.com/pottava/gemini-enterprise-handson/wiki/images/1-5-4.png)
+![1.5.5](https://github.com/pottava/gemini-enterprise-handson/wiki/images/1-5-5.png)
 
 
 ## 1.6. ユーザーの追加
